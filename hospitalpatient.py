@@ -3,7 +3,9 @@ c=0
 d=0
 e=0
 f=0
-for x in range(10):
+for x in range(100):
+    patientid=random.randint(1,100000)
+    print("patient id of person is" , patientid)
     age=random.randint(1,100)
     print("patient age is ",age)
     body_temprature=random.randint(36,40)
@@ -40,3 +42,35 @@ print ("no of critical patients is " , c)
 print("no of high priority patients is " , d)
 print("no of moderate priority pateints is " , e)
 print("no of normal priority patients is " , f)
+
+g=c
+h=d
+j=e
+k=f
+
+vacnt=50
+print("no of vacant beds is ", vacnt)
+
+while g>0:
+    print("bed assigned to critical patient")
+    g=g-1
+    vacnt=vacnt-1
+print("no of vacant beds is " , vacnt)
+if g==0 and vacnt>0:
+    while h>0 and vacnt>0:
+        print("bed assigned to high priority patient")
+        h=h-1
+        vacnt=vacnt-1
+print("no of vacant beds is" , vacnt)
+if g==0 and h==0 and vacnt>0:
+    while j>0 and vacnt>0:
+        print("bed assigned to moderate priority patient")
+        j=j-1
+        vacnt=vacnt-1
+print("no of vacnt beds is  " , vacnt)
+if g== 0 and h ==0 and j==0 and vacnt>0:
+    while k>0 and vacnt>0:
+        print("bed assigned to normal priority patient")
+        k=k-1
+        vacnt=vacnt-1
+    print("no of vacant beds is " , vacnt)
